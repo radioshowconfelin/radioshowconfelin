@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radio Show con Felin</title>
+
+  <link rel="icon" type="image/png" href="Captura de pantalla 2026-04-25 212257.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Live</a>
+    <a class="active" href="#">Videos</a>
+    <a href="#">Playlists</a>
+    <a href="#">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <section class="banner">
+    <img src="WhatsApp Image 2026-04-25 at 9.12.05 PM.jpeg" alt="Radio Show Con Felin Banner">
+  </section>
+
+  <section class="main-grid">
+
+    <div>
+      <h2 class="section-title">ÚLTIMO VIDEO</h2>
+
+      <div class="video-player" id="player">
+        <iframe class="video-frame"
+          src="https://www.youtube.com/embed/2MkZow3-ouY"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="section-title">EXPLORA CATEGORÍAS</h2>
+
+      <div class="cat-container">
+
+        <div class="cat-item"
+          onclick="changeVideo('https://www.youtube.com/embed/iArzqXPswU0')">
+
+          <div class="cat-icon">
+            <i class="fa-solid fa-gavel"></i>
+          </div>
+
+          <span>POLÍTICA</span>
+        </div>
+
+        <div class="cat-item"
+          onclick="changeVideo('https://www.youtube.com/embed/cKytN3DI0CQ')">
+
+          <div class="cat-icon">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+
+          <span>TECNOLOGÍA</span>
+        </div>
+
+        <div class="cat-item"
+          onclick="changeVideo('https://www.youtube.com/embed/b9A7CvEraeI')">
+
+          <div class="cat-icon">
+            <i class="fa-solid fa-users"></i>
+          </div>
+
+          <span>SOCIEDAD</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div>
+      <h2 class="section-title">MÁS VIDEOS POPULARES</h2>
+
+      <div class="popular-grid">
+
+        <div class="pop-item"
+          onclick="changeVideo('https://www.youtube.com/embed/JVvdjp__dEc')">
+
+          <div class="pop-thumb">
+            <img src="https://img.youtube.com/vi/JVvdjp__dEc/hqdefault.jpg">
+            <span class="pop-time">2:26</span>
+          </div>
+
+          <div class="pop-title">Video destacado 1</div>
+        </div>
+
+        <div class="pop-item"
+          onclick="changeVideo('https://www.youtube.com/embed/7g_J5EF4L5s')">
+
+          <div class="pop-thumb">
+            <img src="https://img.youtube.com/vi/7g_J5EF4L5s/hqdefault.jpg">
+            <span class="pop-time">2:28</span>
+          </div>
+
+          <div class="pop-title">Video destacado 2</div>
+        </div>
+
+        <div class="pop-item"
+          onclick="changeVideo('https://www.youtube.com/embed/4ld1SvaxzX4')">
+
+          <div class="pop-thumb">
+            <img src="https://img.youtube.com/vi/4ld1SvaxzX4/hqdefault.jpg">
+            <span class="pop-time">2:30</span>
+          </div>
+
+          <div class="pop-title">Video destacado 3</div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="bottom-grid">
+
+    <div>
+      <h2 class="section-title">REDES SOCIALES</h2>
+
+      <a class="pill pill-fb" href="#">
+        <i class="fa-brands fa-facebook"></i> Facebook
+      </a>
+
+      <a class="pill pill-ig" href="#">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
+    </div>
+
+    <div>
+      <h2 class="section-title">NOTICIAS Y BLOG</h2>
+
+      <ul class="news-list">
+        <li>Última hora: debate político en vivo</li>
+        <li>Resumen semanal del canal</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <form class="contact-form" id="contact">
+
+    <h2 class="section-title">CONTACTO</h2>
+
+    <input type="text" placeholder="Tu nombre" required>
+
+    <input type="email" placeholder="Tu correo" required>
+
+    <textarea rows="4" placeholder="Tu mensaje"></textarea>
+
+    <button class="btn" type="submit">
+      Enviar
+    </button>
+
+  </form>
+
+  <footer>
+    👁️ Visitas hoy: 25,847
+  </footer>
+
+</div>
+
+<script src="script4.js"></script>
+
+</body>
+</html>
